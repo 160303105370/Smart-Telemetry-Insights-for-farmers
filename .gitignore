@@ -1,0 +1,8 @@
+artifacts/
+__pycache__/
+*.pyc
+.env
+ai4i2020.csv
+.DS_Store
+Project Plan.Docx
+predictive_maintenance.csv
